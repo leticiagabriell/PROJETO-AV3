@@ -1,0 +1,50 @@
+:root {
+      --navbar-height: 64px;
+    }
+
+    html, body {
+      height: 100%;
+      margin: 0;
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #f8f9fa;
+    }
+
+    .my-navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      z-index: 1030;
+    }
+
+    main {
+      padding-top: calc(var(--navbar-height) + 16px);
+    }
+
+    .card {
+      margin-bottom: 30px;
+    }
+
+    footer {
+      background-color: #343a40;
+      color: #fff;
+      padding: 20px 0;
+    }
+
+    .navbar-brand i {
+      margin-right: 8px;
+    }
+
+    section {
+      padding: 24px 0;
+    }
+
+    @media (max-width: 576px) {
+      :root {
+        --navbar-height: 56px;
+      }
+
+      main {
+        padding-top: calc(var(--navbar-height) + 8px);
+      }
+    }
